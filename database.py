@@ -7,5 +7,5 @@ conn = psycopg2.connect(
     database="your_database"
 )
 
-print("Database connected successfully")
+print("Databaseconnected successfully")
 
