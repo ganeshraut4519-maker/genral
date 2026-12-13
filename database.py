@@ -8,4 +8,6 @@ conn = psycopg2.connect(
 )
 
 print("Databaseconnected successfully")
+print("connecting to PostgreSQL database...")
+cur = conn.cursor()
 
